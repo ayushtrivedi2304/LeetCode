@@ -4,7 +4,7 @@ Welcome to my LeetCode problem-solving repository! Here, I track my journey, pos
 
 ## 📊 Current Stats
 
-- **Easy:** 154
+- **Easy:** 155
 - **Medium:** 95
 - **Hard:** 8
-- **Total Questions Solved:** 257
+- **Total Questions Solved:** 258
